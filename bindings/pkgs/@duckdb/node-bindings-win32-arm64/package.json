@@ -1,0 +1,15 @@
+{
+  "name": "@duckdb/node-bindings-win32-arm64",
+  "version": "1.4.4-r.1",
+  "license": "MIT",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scriptonist/duckdb-node-neo.git"
+  }
+}
